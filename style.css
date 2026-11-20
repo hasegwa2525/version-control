@@ -1,0 +1,55 @@
+
+/* ページ全体 */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    margin: 0;
+    padding: 40px;
+}
+
+/* タイトル */
+h1 {
+    text-align: center;
+    color: #1e3a5f;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+/* 見出し */
+h2 {
+    color: #1e3a5f;
+    border-bottom: 2px solid #1e3a5f;
+    padding-bottom: 8px;
+}
+
+/* 内容のエリア */
+section {
+    background-color: white;
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* 文章 */
+p {
+    line-height: 1.8;
+}
+
+/* リスト */
+ul {
+    line-height: 2;
+}
+
+/* スマホ対応 */
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+}
